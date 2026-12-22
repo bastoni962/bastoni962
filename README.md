@@ -1,7 +1,7 @@
 ### Hi, I'm Laith 👋
 
 Electrical engineering student (B.Sc., German Jordanian University, graduating March 2027), currently in Hamburg.
-I work on **battery storage (BESS), SCADA monitoring and renewable energy data**: turning raw measurements into numbers an engineer can trust.
+I work on **battery storage (BESS) and SCADA monitoring for wind turbines**: turning raw measurements into numbers an engineer can trust.
 
 Looking for a **full-time engineering role in Germany from April 2027**.
 
